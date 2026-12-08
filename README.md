@@ -122,3 +122,7 @@ python skills/viral-voice/scripts/make_srt.py script.md out.srt
 ```
 
 See [TESTING.md](TESTING.md) for what was actually tested.
+
+## License
+
+Copyright (c) 2026 shajikfrancis. All rights reserved. This is not open-source software: you may not copy, modify or redistribute it without written permission. See [LICENSE](LICENSE).
