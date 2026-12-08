@@ -10,9 +10,45 @@ A reusable skill pack for the **Applied AI Guide** YouTube channel. Five skills 
 | 4 | `viral-voice` | Narration, pacing, pronunciation, captions and SRT |
 | 5 | `viral-check` | Pre-publish review: Ready / Needs edits / Blocked |
 
-## Install
+## Quick start
 
-Requires Python 3 only for the optional helper scripts and installer.
+### Claude Code
+
+1. Get the repo and install the skills for all your projects:
+   ```powershell
+   git clone https://github.com/shajikfrancis/shorts-studio-skills.git
+   cd shorts-studio-skills
+   python tools/install.py --agent claude --scope user
+   ```
+   (No Python? Copy the five folders from `skills/` into `~/.claude/skills/` by hand.)
+2. Start a new Claude Code session (or restart it). Type `/` and you should see `viral-find`, `viral-script`, `viral-animate`, `viral-voice`, `viral-check`.
+3. In a project or episode folder, run:
+   ```text
+   /viral-find AI coding assistants
+   ```
+   Then `/viral-script`, `/viral-animate`, `/viral-voice`, `/viral-check`. Each stage reads and updates `viral-brief.md` in that folder.
+
+### Codex (CLI or IDE)
+
+1. Get the repo and install:
+   ```powershell
+   git clone https://github.com/shajikfrancis/shorts-studio-skills.git
+   cd shorts-studio-skills
+   python tools/install.py --agent codex --scope user
+   ```
+   (Or copy the five folders from `skills/` into `~/.agents/skills/`.) To use the skills in one repository only, run `python tools/install.py --agent codex --scope project --project <path-to-your-project>`.
+2. Restart Codex. Run `/skills` or type `$` to confirm the five skills are listed.
+3. In your episode folder, run:
+   ```text
+   $viral-find AI coding assistants
+   ```
+   Then `$viral-script`, `$viral-animate`, `$viral-voice`, `$viral-check`.
+
+Codex uses `$name` to call a skill, not `/name`. In both agents you can also describe the task in plain words ("write the script for this brief") and the matching skill is picked from its description.
+
+## Install options
+
+Python 3 is needed only for the installer and the optional helper scripts. To install for both agents at once:
 
 ```powershell
 python tools/install.py --agent both --scope user
