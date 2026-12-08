@@ -1,0 +1,5 @@
+﻿/viral-find AI coding assistants. Past videos: 5 ChatGPT prompts; Cursor vs Copilot. No web research; use editorial judgment. Save the brief to viral-brief.md.
+/viral-script
+/viral-animate
+/viral-voice warm, friendly, slightly fast
+/viral-check

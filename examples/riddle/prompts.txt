@@ -1,0 +1,5 @@
+﻿/viral-find riddle: a logic riddle suitable for a 35 second Short. No web research. Save the brief to viral-brief.md.
+/viral-script
+/viral-animate
+/viral-voice calm, playful
+/viral-check

@@ -1,0 +1,77 @@
+1
+00:00:00,000 --> 00:00:02,950
+AI forgets rules?
+One file fixes it.
+
+2
+00:00:03,000 --> 00:00:05,832
+Every chat, you retype
+the same rules:
+
+3
+00:00:05,882 --> 00:00:08,303
+how to test, how to format,
+
+4
+00:00:08,353 --> 00:00:09,950
+what never to touch.
+
+5
+00:00:10,000 --> 00:00:12,617
+Instead, create a Markdown file
+
+6
+00:00:12,667 --> 00:00:15,283
+named AGENTS.md
+
+7
+00:00:15,333 --> 00:00:17,950
+in your project's root folder.
+
+8
+00:00:18,000 --> 00:00:19,191
+Keep it short.
+
+9
+00:00:19,241 --> 00:00:21,674
+List your build and
+test commands.
+
+10
+00:00:21,724 --> 00:00:23,329
+Add your code style.
+
+11
+00:00:23,379 --> 00:00:26,226
+Then write a few
+do's and don'ts.
+
+12
+00:00:26,276 --> 00:00:28,295
+Like: run tests
+before finishing.
+
+13
+00:00:28,345 --> 00:00:29,950
+Never edit generated files.
+
+14
+00:00:30,000 --> 00:00:32,258
+Some tools read it
+automatically;
+
+15
+00:00:32,308 --> 00:00:34,566
+others use their own filename.
+
+16
+00:00:34,616 --> 00:00:35,950
+Check your docs.
+
+17
+00:00:36,000 --> 00:00:38,223
+Like this Short and subscribe
+
+18
+00:00:38,273 --> 00:00:40,950
+to Applied AI Guide for more.

@@ -1,0 +1,77 @@
+1
+00:00:00,000 --> 00:00:01,400
+Every label's wrong.
+
+2
+00:00:01,500 --> 00:00:02,950
+One pick fixes all.
+
+3
+00:00:03,000 --> 00:00:05,400
+Boxes labeled Apples,
+Oranges, Mixed.
+
+4
+00:00:05,500 --> 00:00:07,000
+One holds only apples,
+
+5
+00:00:07,000 --> 00:00:08,700
+one only oranges, one both.
+
+6
+00:00:08,800 --> 00:00:10,200
+Every label is wrong.
+
+7
+00:00:10,300 --> 00:00:11,800
+Take one fruit, unseen,
+
+8
+00:00:11,800 --> 00:00:12,950
+from one box.
+
+9
+00:00:13,000 --> 00:00:14,950
+Which box do you pick?
+
+10
+00:00:20,000 --> 00:00:21,300
+Pick from Mixed.
+
+11
+00:00:21,500 --> 00:00:22,900
+Its label is wrong,
+
+12
+00:00:23,000 --> 00:00:24,000
+so it's pure.
+
+13
+00:00:24,200 --> 00:00:25,950
+Say you draw an apple.
+
+14
+00:00:26,000 --> 00:00:27,200
+That's apples.
+
+15
+00:00:27,400 --> 00:00:29,200
+Oranges label?
+Not oranges,
+
+16
+00:00:29,300 --> 00:00:30,400
+not apples: Mixed.
+
+17
+00:00:30,500 --> 00:00:31,900
+Last box: oranges.
+
+18
+00:00:32,000 --> 00:00:34,000
+Like this Short and subscribe
+
+19
+00:00:34,100 --> 00:00:36,900
+to Applied AI Guide for more.
